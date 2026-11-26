@@ -78,7 +78,7 @@ Tests live in `src/sbt-test/sbt-mojoz-simple-test-cases/`, one subdirectory per 
 - **querease** 11.0.0-SNAPSHOT — View compilation via `ViewCompiler` trait
 - **tresql** 14.0.0-SNAPSHOT — SQL query building; `TableMetadata` consumed by tresql at runtime
 - **sbt2-compat** 0.2.0 — Shared API for the sbt 1 / sbt 2 plugin cross-build
-- **sbt-version-policy** 3.3.0 — Binary-compatibility check (`versionPolicyCheck`)
+- **sbt-version-policy** 3.4.0 — Binary-compatibility check (`versionPolicyCheck`)
 
 ## Toolchain
 
