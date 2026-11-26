@@ -14,14 +14,14 @@ lazy val root = (project in file("."))
     (pluginCrossBuild / sbtVersion) := {
       scalaBinaryVersion.value match {
         case "2.12" => "1.13.1"
-        case _      => "2.0.7"
+        case _      => "2.0.12"
       }
     },
     scripted / scalaVersion := scala212,
     scriptedSbt := {
       scalaBinaryVersion.value match {
         case "2.12" => "1.13.1"
-        case _      => "2.0.7"
+        case _      => "2.0.12"
       }
     },
     ThisBuild / versionScheme          := Some("semver-spec"),
