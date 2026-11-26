@@ -23,5 +23,5 @@ Compile / compile := Def.uncached {
 }
 
 libraryDependencies ++= Seq(
-  "org.mojoz"                  %% "querease"                          % "10.2.1",
+  "org.mojoz"                  %% "querease"                          % "11.0.0-SNAPSHOT",
 )
