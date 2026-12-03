@@ -74,7 +74,7 @@ Tests live in `src/sbt-test/sbt-mojoz-simple-test-cases/`, one subdirectory per 
 
 ## Key Dependencies
 
-- **mojoz** 7.2.2 — Metadata model (`TableDef`, `ViewDef`) and `ScalaDtoGenerator`, `DdlGenerator`
+- **mojoz** 7.2.3 — Metadata model (`TableDef`, `ViewDef`) and `ScalaDtoGenerator`, `DdlGenerator`
 - **querease** 11.0.0-SNAPSHOT — View compilation via `ViewCompiler` trait
 - **tresql** 14.0.0-SNAPSHOT — SQL query building; `TableMetadata` consumed by tresql at runtime
 - **sbt2-compat** 0.2.0 — Shared API for the sbt 1 / sbt 2 plugin cross-build
